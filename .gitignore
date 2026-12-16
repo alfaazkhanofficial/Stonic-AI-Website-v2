@@ -1,0 +1,8 @@
+node_modules
+.next
+out
+.DS_Store
+.env*
+
+# Large release installer
+/public/media/Stonic AI Setup 1.0.0.exe
